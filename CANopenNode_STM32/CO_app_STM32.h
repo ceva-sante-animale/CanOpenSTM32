@@ -51,6 +51,8 @@ typedef struct {
     uint8_t outStatusLEDRed;   // This will be updated by the stack - Use them for the LED management
     CO_t* canOpenStack;
 
+    void (*pdo_init)( CO_RPDO_t *, CO_TPDO_t * ); // $MG: add PDOs init function.
+
 } CANopenNodeSTM32;
 
 
