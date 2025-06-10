@@ -217,7 +217,7 @@ canopen_app_process() {
         CO_NMT_reset_cmd_t reset_status;
         uint32_t timeDifference_us = (time_current - time_old) * 1000;
         time_old = time_current;
-        reset_status = CO_process(CO, false, timeDifference_us, NULL);
+        reset_status = CO_process(CO, true, timeDifference_us, NULL);
         canopenNodeSTM32->outStatusLEDRed = CO_LED_RED(CO->LEDs, CO_LED_CANopen);
         canopenNodeSTM32->outStatusLEDGreen = CO_LED_GREEN(CO->LEDs, CO_LED_CANopen);
 
